@@ -1,0 +1,3 @@
+[submodule "challenges/Base64by32/basemulticoder"]
+	path = challenges/Base64by32/basemulticoder
+	url = https://github.com/jabb4/basemulticoder.git
